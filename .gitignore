@@ -1,0 +1,66 @@
+# Arduino IDE
+
+*.ino.with_bootloader.bin
+*.elf
+*.bin
+*.map
+
+# Build folders
+
+build/
+dist/
+out/
+
+# PlatformIO
+
+.pio/
+.vscode/
+
+# Arduino IDE
+
+*.tmp
+*.bak
+
+# macOS
+
+.DS_Store
+
+# Windows
+
+Thumbs.db
+desktop.ini
+
+# Logs
+
+*.log
+
+# Secrets
+
+secrets.h
+wifi_credentials.h
+config_private.h
+
+# Certificates
+
+*.pem
+*.key
+*.crt
+
+# Local environment files
+
+.env
+.env.*
+
+# OTA
+
+ota_password.h
+
+# Temporary files
+
+*.swp
+*.swo
+
+# n8n exports containing credentials
+
+*n8n-credentials*
+credentials.json
